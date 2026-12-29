@@ -4,6 +4,12 @@
 ## Project Overview
 An interactive business intelligence dashboard built using real-world Brazilian e-commerce data to analyze sales performance, customer behavior, product categories, payment methods, and delivery performance.
 
+
+## Dashboard Preview
+
+![E-Commerce Sales Dashboard](Dashboard.png)
+
+
 ## Tech Stack
 - PostgreSQL
 - SQL
